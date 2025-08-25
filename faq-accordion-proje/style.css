@@ -1,0 +1,101 @@
+body{
+    background-color: rgb(228, 203, 218);
+    margin:0;
+    padding:0;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+main{
+    margin:0;
+    background-image: url(images/background-pattern-desktop.svg);
+    width:100vw;
+    height:40vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    
+}
+
+p{
+    font-size: 0.76rem;
+}
+
+.faq__items__container{
+    
+  width: 60vw;
+  height: 90vh;
+  background-color: aliceblue;
+  border-radius: 8px;
+  box-shadow: 4px 4px 10px rgba(0,0,0,0.3);
+  position: absolute;
+  left: 50%;
+  top: 10%;
+  transform: translate(-50%, 0);
+  box-sizing: border-box;
+
+}
+.faq__items button{
+    font-weight: bold;
+    margin: auto;
+    
+    
+}
+
+.faq__items img{
+    width: 2rem;
+    position: absolute;
+    margin-left: 15px;
+
+}
+
+.faq__items h1{
+    margin-left:50px ;
+    vertical-align: center;
+    font-size: 2rem;
+    color: rgb(94, 23, 67);
+}
+
+.acordion-menu{
+    background-color: aliceblue;
+    box-sizing: border-box;
+    cursor: pointer;
+    padding: 1rem;
+    width: 100%;
+    text-align: left;
+    align-items: center;
+    vertical-align: middle;
+    border:none;
+    outline: none;
+    transition: 0.4s;
+    font-size: 1rem;
+    
+}
+
+.active, .acordion-menu:hover{
+    background-color: rgb(228, 203, 218);
+    color: aliceblue;
+}
+
+.acordion-menu::after{
+    content:url("images/icon-plus.svg");
+  font-size:0.5rem;
+  float: right;
+  margin-left: 5px;
+}
+
+.active::after{
+    content: url("images/icon-minus.svg");
+
+}
+
+.panel{
+    padding: 0 18px;
+    background-color: aliceblue;
+    display: none;
+    overflow: hidden;
+}
+
+
